@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "dev.anotherteam.householdtracker",
+    "sha256_cert_fingerprints": ["FE:99:8E:46:B7:F5:1A:AD:2D:FC:11:66:1D:3C:CF:59:49:C7:83:3F:26:EE:AB:2A:56:52:AE:DC:5C:D0:CE:C4"]
+  }
+}]
